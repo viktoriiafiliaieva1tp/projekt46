@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Formularz - ćwiczenie</title>
+    <style>
+        .container {
+            border-radius: 5px;
+            background-color: pink;
+            padding: 20px;
+            font-family: "Georgia", serif;
+        }
+
+        input[type=text], input[type=email], select, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+            margin-top: 6px;
+            margin-bottom: 16px;
+        }
+
+        textarea {
+            height: 100px;
+            resize: none;
+        }
+
+        input[type=text]:focus, input[type=email]:focus, select:focus, textarea:focus {
+            border: 1px solid #555;
+        }
+
+        input[type=submit] {
+            width: 100%;
+            background-color: #0077ff;
+            color: white;
+            padding: 14px 20px;
+            margin: 8px 0;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        input[type=submit]:hover {
+            background-color: #005bb5;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <form>
+        <label for="name">Imię i nazwisko</label>
+        <input type="text" id="name" name="name" placeholder="Twoje imię i nazwisko..">
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" placeholder="Twój e-mail..">
+
+        <label for="track">Zespołu "Chase Atlantic"</label>
+        <select id="track" name="track">
+            <option value="1">Into It</option>
+            <option value="2">Friends</option>
+            <option value="3">Swim</option>
+            <option value="4">The Walls</option>
+            <option value="5">Slow Down</option>
+            <option value="6">Consume</option>
+            <option value="7">Okay</option>
+        </select>
+        
+
+        <label for="msg">Wiadomość do zespołu</label>
+        <textarea id="msg" name="msg" placeholder="Napisz coś o Chase Atlantic.."></textarea>
+
+        <input type="submit" value="Wyślij do Zespołu">
+    </form>
+</div>
+
+</body>
+</html>
